@@ -46,7 +46,7 @@ const doctors = {
   vetoshko: { name: 'Ветошко Владимир Иванович', image: 'vetoshko.webp', description: 'Стоматолог-ортопед. Занимается восстановлением зубов с помощью коронок и протезирования.', service: 'Коронки и протезирование' }
 };
 function bookLink(service) {
-  return `<a class="button primary" href="${new URL('index.html#appointment', SITE_ROOT).href}" data-book="${service}">Записаться на приём <span aria-hidden="true">↗</span></a>`;
+  return `<a class="button primary" href="${new URL('index.html#appointment', SITE_ROOT).href}" data-book="${service}">Записаться на приём <span aria-hidden="true">↗︎</span></a>`;
 }
 document.addEventListener('click', event => {
   const doctor = event.target.closest('[data-doctor]');
@@ -88,7 +88,7 @@ if (bookingMount) {
     const fallback = document.createElement('a');
     fallback.className = 'button light';
     fallback.href = bookingUrl || 'tel:+74812229650';
-    fallback.textContent = bookingUrl ? 'Открыть запись в отдельном окне ↗' : 'Позвонить для записи ↗';
+    fallback.textContent = bookingUrl ? 'Открыть запись в отдельном окне ↗︎' : 'Позвонить для записи ↗︎';
     if (bookingUrl) { fallback.target = '_blank'; fallback.rel = 'noopener noreferrer'; }
     bookingMount.append(fallback);
   } else if (bookingUrl) {
@@ -96,7 +96,7 @@ if (bookingMount) {
     action.href = bookingUrl;
     action.target = '_blank';
     action.rel = 'noopener noreferrer';
-    action.textContent = 'Выбрать время приёма ↗';
+    action.textContent = 'Выбрать время приёма ↗︎';
     bookingMount.querySelector('p').textContent = 'Выберите врача и свободное время в сервисе онлайн-записи.';
   }
 }

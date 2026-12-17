@@ -1,0 +1,3 @@
+error: site\index.html does not read as prose: 0 common words in 791 (gibberish or a word list); pass real copy in English, German, French, Spanish or Italian
+
+Exit code: 2

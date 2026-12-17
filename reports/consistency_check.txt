@@ -1,0 +1,69 @@
+consistency_check: site/index.html  (2118 declarations, 38% through var())
+  FAIL spacing_values    14 distinct / budget 10
+         24px                               x168 styles.css:39
+         16px                               x80  styles.css:56
+         12px                               x60  styles.css:40
+         8px                                x58  styles.css:55
+         32px                               x58  styles.css:77
+         48px                               x34  styles.css:71
+         64px                               x20  styles.css:71
+         4px                                x12  styles.css:90
+         20px                               x6   styles.css:241
+         96px                               x2   styles.css:37
+         -8px                               x2   styles.css:81
+         2px                                x2   styles.css:157
+         120px                              x2   styles.css:191
+         40px                               x2   styles.css:300
+  FAIL radius_values      5 distinct / budget 4
+         16px                               x18  styles.css:88
+         8px                                x16  styles.css:40
+         24px                               x14  styles.css:85
+         50%                                x10  styles.css:57
+         pill                               x4   styles.css:87
+  FAIL colour_values     13 distinct / budget 12
+         #102323                            x90  styles.css:23
+         #ffffff                            x86  styles.css:23
+         #0f5959                            x60  styles.css:35
+         #718d8a                            x48  styles.css:45
+         #c3f4ed                            x8   styles.css:39
+         #b7cfca                            x8   styles.css:140
+         #a4e7df                            x4   styles.css:43
+         #182b360a                          x4   styles.css:43
+         #8ed5cd                            x2   styles.css:44
+         #182b3633                          x2   styles.css:178
+         #182b36b3                          x2   styles.css:179
+         #56b3b2                            x2   styles.css:220
+         white                              x2   styles.css:225
+  ok   font_families      1 distinct / budget 2
+  FAIL font_sizes        26 distinct / budget 9
+         .8125rem                           x50  styles.css:39
+         1.5rem                             x24  styles.css:34
+         .875rem                            x24  styles.css:40
+         14px                               x16  styles.css:215
+         1rem                               x12  styles.css:107
+         1.125rem                           x8   styles.css:41
+         28px                               x8   styles.css:97
+         21px                               x8   styles.css:106
+         16px                               x8   styles.css:266
+         24px                               x6   styles.css:281
+         12px                               x6   styles.css:297
+         clamp(2.7rem,9vw,3.8rem)           x4   styles.css:32
+         48px                               x4   styles.css:116
+         13px                               x4   styles.css:203
+  ok   shadow_styles      2 distinct / budget 2
+  ok   durations          2 distinct / budget 6
+  ok   accent_hues        2 distinct / budget 2
+  FAIL button_variants    8 distinct / budget 2
+         button ghost                       x4   html:56
+         button secondary                   x3   html:45
+         button header-book primary         x1   html:28
+         button menu-toggle secondary       x1   html:29
+         button hero-cta primary            x1   html:39
+         button light                       x1   html:66
+         button primary                     x1   html:70
+         button dialog-close secondary      x1   html:71
+  WARN off-grid    styles.css:157         2px        margin 2px is off the 4px grid
+  WARN off-grid    styles.css:157         2px        margin 2px is off the 4px grid
+  5 categories over budget, 2 warnings
+
+Exit code: 1

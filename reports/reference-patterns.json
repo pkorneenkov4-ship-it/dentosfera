@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-17T14:31:32.646985",
+    "tool": "ai_slop_detector.py",
+    "version": "2.0.0",
+    "threshold": 0.5
+  },
+  "grade": "B",
+  "summary": {
+    "total_patterns": 2,
+    "above_threshold": 2,
+    "below_threshold": 0,
+    "by_category": {
+      "copy": 2
+    }
+  },
+  "findings": [
+    {
+      "pattern_type": "copy_placeholder",
+      "description": "Placeholder text detected: 'placeholder'",
+      "confidence": 0.95,
+      "evidence": "placeholder",
+      "line": 386,
+      "remediation": "Replace with real content or clearly mark as draft with a visible indicator."
+    },
+    {
+      "pattern_type": "copy_placeholder",
+      "description": "Placeholder text detected: 'placeholder'",
+      "confidence": 0.95,
+      "evidence": "placeholder",
+      "line": 390,
+      "remediation": "Replace with real content or clearly mark as draft with a visible indicator."
+    }
+  ],
+  "findings_by_category": {
+    "copy": [
+      {
+        "pattern_type": "copy_placeholder",
+        "description": "Placeholder text detected: 'placeholder'",
+        "confidence": 0.95,
+        "evidence": "placeholder",
+        "line": 386,
+        "remediation": "Replace with real content or clearly mark as draft with a visible indicator."
+      },
+      {
+        "pattern_type": "copy_placeholder",
+        "description": "Placeholder text detected: 'placeholder'",
+        "confidence": 0.95,
+        "evidence": "placeholder",
+        "line": 390,
+        "remediation": "Replace with real content or clearly mark as draft with a visible indicator."
+      }
+    ]
+  }
+}

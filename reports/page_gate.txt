@@ -1,0 +1,9 @@
+page_gate: site\index.html  kind=service sections=9 words=44 images=12 effects=0 fonts=0
+  WARN L-    fixed-elements    3 fixed or sticky rules; only the header should stay put [styles.css:53]
+  WARN L41   hero-lazy         hero image is lazy; load it eagerly with fetchpriority=high
+  WARN L41   hero-lazy         hero image is lazy; load it eagerly with fetchpriority=high
+  WARN L41   hero-lazy         hero image is lazy; load it eagerly with fetchpriority=high
+  WARN L46   section-heading   section (no id) has no heading naming what it holds
+  0 FAIL, 5 WARN
+
+Exit code: 0

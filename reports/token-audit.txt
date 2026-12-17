@@ -1,0 +1,3 @@
+TOKEN AUDIT  PASS  target AA  modes dark, light
+  critical 0  high 0  medium 0  low 0
+  clean: every automated rule passed; review the manual rules in references/ux-rules.json

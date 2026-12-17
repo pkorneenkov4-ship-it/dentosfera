@@ -41,7 +41,7 @@ dialog.addEventListener('close', () => {
 });
 
 const doctors = {
-  fomchenko: { name: 'Фомченко Алёна Игоревна', image: 'fomchenko.webp', description: 'Стоматолог, эндодонтист-микроскопист, гигиенист. Занимается лечением каналов под увеличением и профессиональной гигиеной.', service: 'Лечение зубов' },
+  yarunova: { name: 'Ярунова Вероника Андреевна', image: 'yarunova.webp', description: 'Стоматолог-терапевт, эндодонтист-микроскопист, гигиенист. Занимается лечением каналов под увеличением и профессиональной гигиеной.', service: 'Лечение зубов' },
   rumyantsev: { name: 'Румянцев Иван Дмитриевич', image: 'rumyantsev.webp', description: 'Стоматолог-хирург, имплантолог. Направления работы — имплантация и хирургическое лечение.', service: 'Имплантация' },
   vetoshko: { name: 'Ветошко Владимир Иванович', image: 'vetoshko.webp', description: 'Стоматолог-ортопед. Занимается восстановлением зубов с помощью коронок и протезирования.', service: 'Коронки и протезирование' }
 };
@@ -139,17 +139,17 @@ saveReadingSettings();
 
 const searchForm = document.querySelector('[data-site-search]');
 const searchIndex = [
-  ['Лечение зубов', 'Боль, кариес, пломба, каналы, терапевт, Фомченко, стоимость', 'services/lechenie-zubov.html'],
+  ['Лечение зубов', 'Боль, кариес, пломба, каналы, терапевт, Ярунова, стоимость', 'services/lechenie-zubov.html'],
   ['Имплантация', 'Нет зуба, имплантат, хирург, Румянцев, стоимость', 'services/implantaciya.html'],
   ['Коронки и протезирование', 'Разрушенный зуб, накладка, протез, жевание, Ветошко, стоимость', 'services/koronki-i-protezy.html'],
-  ['Профессиональная гигиена', 'Чистка, налёт, камень, кровоточивость, Фомченко, стоимость', 'services/gigiena.html'],
+  ['Профессиональная гигиена', 'Чистка, налёт, камень, кровоточивость, Ярунова, стоимость', 'services/gigiena.html'],
   ['Удаление зубов', 'Хирург, Румянцев, зуб мудрости, стоимость', 'services/udalenie-zubov.html'],
   ['3D-диагностика', 'Рентген, снимок, томография, КЛКТ, цена', 'services/diagnostika.html'],
   ['Как добраться', 'Карта, адрес, Смоленск, Шевченко 71, телефон, контакты, время', 'index.html#contacts'],
   ['Цены', 'Прейскурант, стоимость лечения, консультация', 'patients.html#prices'],
   ['Документы пациентам', 'Лицензия, договор, права, политика, персональные данные, образование', 'patients.html#documents'],
   ['Запись на приём', 'Консультация, первый визит, ПроДокторов, МедТочка', 'index.html#appointment'],
-  ['Команда клиники', 'Врачи, Фомченко, Румянцев, Ветошко', 'index.html#doctors']
+  ['Команда клиники', 'Врачи, Ярунова, Румянцев, Ветошко', 'index.html#doctors']
 ];
 if (searchForm) {
   const input = searchForm.querySelector('input');
@@ -176,6 +176,54 @@ if (searchForm) {
   searchForm.addEventListener('submit', event => { event.preventDefault(); searchSite(); });
   input.addEventListener('input', searchSite);
   searchSite();
+}
+// Demo appointment form: validates locally and shows a confirmation.
+// No data leaves the browser — wire up a real endpoint before launch.
+const appointmentForm = document.querySelector('#appointment-form');
+if (appointmentForm) {
+  const phoneInput = appointmentForm.querySelector('#ap-phone');
+  const status = appointmentForm.querySelector('#ap-status');
+  const note = appointmentForm.querySelector('#ap-note');
+  const digits = value => value.replace(/\D/g, '');
+  phoneInput.addEventListener('input', () => {
+    let d = digits(phoneInput.value).replace(/^8/, '7');
+    if (!d) { phoneInput.value = ''; return; }
+    if (d[0] !== '7') d = '7' + d;
+    d = d.slice(0, 11);
+    let out = '+7';
+    if (d.length > 1) out += ' (' + d.slice(1, 4);
+    if (d.length >= 4) out += ')';
+    if (d.length > 4) out += ' ' + d.slice(4, 7);
+    if (d.length > 7) out += '-' + d.slice(7, 9);
+    if (d.length > 9) out += '-' + d.slice(9, 11);
+    phoneInput.value = out;
+  });
+  appointmentForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const name = appointmentForm.querySelector('#ap-name');
+    const consent = appointmentForm.querySelector('input[name="consent"]');
+    appointmentForm.querySelectorAll('.field-error').forEach(el => el.remove());
+    let firstBad = null;
+    const fail = (input, message) => {
+      input.setAttribute('aria-invalid', 'true');
+      input.style.borderColor = 'var(--error)';
+      const err = document.createElement('small');
+      err.className = 'field-error';
+      err.style.color = 'var(--error)';
+      err.textContent = message;
+      input.closest('.field').append(err);
+      if (!firstBad) firstBad = input;
+    };
+    [name, phoneInput].forEach(el => { el.style.borderColor = ''; el.removeAttribute('aria-invalid'); });
+    if (name.value.trim().length < 2) fail(name, 'Укажите имя — минимум 2 символа');
+    if (digits(phoneInput.value).length !== 11) fail(phoneInput, 'Укажите телефон полностью');
+    if (!consent.checked) fail(consent, 'Нужно согласие на обработку данных');
+    if (firstBad) { status.hidden = true; firstBad.focus(); return; }
+    status.hidden = false;
+    status.textContent = `Спасибо, ${name.value.trim()}! Заявка принята (демо). Мы перезвоним на ${phoneInput.value} и согласуем время визита.`;
+    note.hidden = true;
+    appointmentForm.querySelectorAll('input, select, button').forEach(el => { el.disabled = true; });
+  });
 }
 // One quiet accent entrance per section; all content stays visible without JS.
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {

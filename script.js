@@ -230,3 +230,27 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-in-view'); observer.unobserve(entry.target); } }), { threshold: .12 });
   document.querySelectorAll('.section').forEach(section => observer.observe(section));
 }
+
+// Mobile action bar: appears only after the hero CTA is out of view and hides
+// while the appointment section is on screen, so the page never shows three
+// "book" prompts at once and the bar never covers the form.
+(() => {
+  const bar = document.getElementById('mobile-actions');
+  const hero = document.querySelector('.hero');
+  const appointment = document.getElementById('appointment');
+  if (!bar || !hero || !appointment || !('IntersectionObserver' in window)) return;
+  let heroVisible = true;
+  let appointmentVisible = false;
+  const update = () => bar.classList.toggle('is-visible', !heroVisible && !appointmentVisible);
+  new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.target === hero) heroVisible = entry.isIntersecting;
+      if (entry.target === appointment) appointmentVisible = entry.isIntersecting;
+    });
+    update();
+  }, { threshold: 0 }).observe(hero);
+  new IntersectionObserver(entries => {
+    entries.forEach(entry => { if (entry.target === appointment) appointmentVisible = entry.isIntersecting; });
+    update();
+  }, { threshold: 0 }).observe(appointment);
+})();

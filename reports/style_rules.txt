@@ -1,0 +1,20 @@
+style_rules: site\index.html  (894 rules)
+  FAIL contrast-pair  styles.css:42      .primary: text #102323 on #0f5959 is 2.0:1; body text needs 4.5:1, large text 3:1
+  FAIL contrast-pair  styles.css:42      .primary: text #102323 on #0f5959 is 2.0:1; body text needs 4.5:1, large text 3:1
+  WARN small-body     styles.css:167     dd at 14px: text people read is 16px or more
+  WARN small-body     styles.css:167     dd at 14px: text people read is 16px or more
+  WARN small-body     styles.css:190     .trust-bar p at 13px: text people read is 16px or more
+  WARN small-body     styles.css:190     .trust-bar p at 13px: text people read is 16px or more
+  WARN tiny-text      styles.css:297     .utility-row at 12px: nothing on the page under 13px
+  WARN tiny-text      styles.css:297     .utility-row at 12px: nothing on the page under 13px
+  WARN tiny-text      styles.css:299     .reading-toggle at 12px: nothing on the page under 13px
+  WARN tiny-text      styles.css:299     .reading-toggle at 12px: nothing on the page under 13px
+  WARN tiny-text      styles.css:301     .hero .eyebrow at 12px: nothing on the page under 13px
+  WARN tiny-text      styles.css:301     .hero .eyebrow at 12px: nothing on the page under 13px
+  WARN small-body     styles.css:330     th,td at 14px: text people read is 16px or more
+  WARN small-body     styles.css:330     th,td at 14px: text people read is 16px or more
+  WARN small-body     styles.css:82      .hero-people p at 13px: text people read is 16px or more
+  WARN small-body     styles.css:82      .hero-people p at 13px: text people read is 16px or more
+  WARN small-body     styles.css:95      .trust-bar p at 14px: text people read is 16px or more
+  WARN small-body     styles.css:95      .trust-bar p at 14px: text people read is 16px or more
+  2 FAIL, 16 WARN

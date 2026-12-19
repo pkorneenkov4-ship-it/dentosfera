@@ -1,0 +1,70 @@
+{
+  "pairs": [
+    {
+      "label": "Body",
+      "foreground": "#193435",
+      "background": "#ffffff",
+      "text_size": "normal"
+    },
+    {
+      "label": "Muted on white",
+      "foreground": "#52696a",
+      "background": "#ffffff",
+      "text_size": "normal"
+    },
+    {
+      "label": "Muted on surface",
+      "foreground": "#52696a",
+      "background": "#f2f7f6",
+      "text_size": "normal"
+    },
+    {
+      "label": "Muted on blue surface",
+      "foreground": "#52696a",
+      "background": "#e9f4f2",
+      "text_size": "normal"
+    },
+    {
+      "label": "Primary label",
+      "foreground": "#ffffff",
+      "background": "#0f5959",
+      "text_size": "normal"
+    },
+    {
+      "label": "Hover label",
+      "foreground": "#ffffff",
+      "background": "#0c4949",
+      "text_size": "normal"
+    },
+    {
+      "label": "Active label",
+      "foreground": "#ffffff",
+      "background": "#093b3b",
+      "text_size": "normal"
+    },
+    {
+      "label": "Accent text",
+      "foreground": "#0f5959",
+      "background": "#ffffff",
+      "text_size": "normal"
+    },
+    {
+      "label": "Input border",
+      "foreground": "#718d8a",
+      "background": "#ffffff",
+      "text_size": "ui"
+    },
+    {
+      "label": "Focus",
+      "foreground": "#0f5959",
+      "background": "#ffffff",
+      "text_size": "ui"
+    },
+    {
+      "label": "Form focus",
+      "foreground": "#ffffff",
+      "background": "#0f5959",
+      "text_size": "ui"
+    }
+  ]
+}

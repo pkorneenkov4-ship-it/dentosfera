@@ -1,0 +1,215 @@
+{
+  "passed": true,
+  "externalServices": "Blocked during offline QA; live Yandex/provider rendering not verified",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true
+      }
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "scrollWidth": 1024,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true
+      }
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "scrollWidth": 820,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true,
+        "escapeClosesDialog": true,
+        "reducedMotion": true,
+        "readingModeNoOverflow": true,
+        "readingModeHidesImages": true,
+        "readingModeTextSize": true
+      },
+      "readingDebug": {
+        "data": {
+          "kind": "service",
+          "reading": "true",
+          "readingSize": "24",
+          "readingPalette": "dark",
+          "readingImages": "hidden"
+        },
+        "width": 390,
+        "scrollWidth": 375,
+        "imageDisplay": "none",
+        "overflows": []
+      }
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "scrollWidth": 320,
+      "checks": {
+        "noHorizontalOverflow": true,
+        "allImagesLoaded": true,
+        "allAnchorTargetsExist": true,
+        "oneH1": true,
+        "menuOpens": true,
+        "menuClosesOnNavigation": true,
+        "sixServicePages": true,
+        "locationFollowsHero": true,
+        "realYandexMap": true,
+        "bookingMount": true,
+        "doctorDialog": true,
+        "focusInsideModal": true,
+        "caseDialog": true,
+        "videoDialog": true,
+        "readingToggle": true
+      }
+    }
+  ],
+  "pages": [
+    {
+      "path": "services/lechenie-zubov.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "services/implantaciya.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "services/koronki-i-protezy.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "services/gigiena.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "services/udalenie-zubov.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "services/diagnostika.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "patients.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true
+    },
+    {
+      "path": "search.html",
+      "h1": 1,
+      "overflow": false,
+      "images": true,
+      "menu": true,
+      "search": true
+    }
+  ]
+}

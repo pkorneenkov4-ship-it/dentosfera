@@ -1,0 +1,75 @@
+{
+  "color": {
+    "light": {
+      "bg": "#FFFFFF",
+      "surface": "#FFFFFF",
+      "fg": "#102323",
+      "muted_fg": "#102323",
+      "primary": "#0F5959",
+      "on_primary": "#FFFFFF",
+      "accent": "#56B3B2",
+      "border": "#718D8A",
+      "danger": "#A51D24"
+    },
+    "dark": {
+      "bg": "#102323",
+      "surface": "#183333",
+      "fg": "#FFFFFF",
+      "muted_fg": "#E4EEEE",
+      "primary": "#C3F4ED",
+      "on_primary": "#102323",
+      "accent": "#56B3B2",
+      "border": "#9EB9B5",
+      "danger": "#FFB4AB"
+    }
+  },
+  "font": {
+    "families": [
+      "Segoe UI"
+    ],
+    "scale": [
+      13.0,
+      14.0,
+      16.0,
+      18.0,
+      24.0
+    ],
+    "base_size": 16.0
+  },
+  "space": [
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0,
+    32.0,
+    48.0,
+    64.0,
+    96.0
+  ],
+  "radius": {
+    "radius-sm": 8.0,
+    "radius-md": 16.0,
+    "radius-lg": 24.0,
+    "radius-pill": 999.0
+  },
+  "motion": {
+    "durations_ms": [
+      180.0,
+      400.0
+    ],
+    "reduced_motion": true
+  },
+  "modes": [
+    "light"
+  ],
+  "focus": {
+    "width": 3.0
+  },
+  "touch_target": 44.0,
+  "extraction": {
+    "unresolved": [],
+    "notes": []
+  },
+  "contrast_target": "AA"
+}

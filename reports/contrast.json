@@ -1,0 +1,349 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-17T15:21:12.650068",
+    "tool": "color_contrast_checker.py",
+    "version": "2.0.0",
+    "wcag_level": "AA"
+  },
+  "summary": {
+    "total_pairs": 11,
+    "passing": 11,
+    "failing": 0,
+    "errors": 0,
+    "compliance_rate": 100.0
+  },
+  "results": [
+    {
+      "foreground": {
+        "input": "#193435",
+        "rgb": [
+          25,
+          52,
+          53
+        ],
+        "hex": "#193435"
+      },
+      "background": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "contrast_ratio": 13.26,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Body"
+    },
+    {
+      "foreground": {
+        "input": "#52696a",
+        "rgb": [
+          82,
+          105,
+          106
+        ],
+        "hex": "#52696a"
+      },
+      "background": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "contrast_ratio": 5.85,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": false,
+      "wcag_aaa_large": true,
+      "label": "Muted on white"
+    },
+    {
+      "foreground": {
+        "input": "#52696a",
+        "rgb": [
+          82,
+          105,
+          106
+        ],
+        "hex": "#52696a"
+      },
+      "background": {
+        "input": "#f2f7f6",
+        "rgb": [
+          242,
+          247,
+          246
+        ],
+        "hex": "#f2f7f6"
+      },
+      "contrast_ratio": 5.41,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": false,
+      "wcag_aaa_large": true,
+      "label": "Muted on surface"
+    },
+    {
+      "foreground": {
+        "input": "#52696a",
+        "rgb": [
+          82,
+          105,
+          106
+        ],
+        "hex": "#52696a"
+      },
+      "background": {
+        "input": "#e9f4f2",
+        "rgb": [
+          233,
+          244,
+          242
+        ],
+        "hex": "#e9f4f2"
+      },
+      "contrast_ratio": 5.21,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": false,
+      "wcag_aaa_large": true,
+      "label": "Muted on blue surface"
+    },
+    {
+      "foreground": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "background": {
+        "input": "#0f5959",
+        "rgb": [
+          15,
+          89,
+          89
+        ],
+        "hex": "#0f5959"
+      },
+      "contrast_ratio": 8.1,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Primary label"
+    },
+    {
+      "foreground": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "background": {
+        "input": "#0c4949",
+        "rgb": [
+          12,
+          73,
+          73
+        ],
+        "hex": "#0c4949"
+      },
+      "contrast_ratio": 10.17,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Hover label"
+    },
+    {
+      "foreground": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "background": {
+        "input": "#093b3b",
+        "rgb": [
+          9,
+          59,
+          59
+        ],
+        "hex": "#093b3b"
+      },
+      "contrast_ratio": 12.35,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Active label"
+    },
+    {
+      "foreground": {
+        "input": "#0f5959",
+        "rgb": [
+          15,
+          89,
+          89
+        ],
+        "hex": "#0f5959"
+      },
+      "background": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "contrast_ratio": 8.1,
+      "required_ratio": 4.5,
+      "level": "AA",
+      "text_size": "normal text",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Accent text"
+    },
+    {
+      "foreground": {
+        "input": "#718d8a",
+        "rgb": [
+          113,
+          141,
+          138
+        ],
+        "hex": "#718d8a"
+      },
+      "background": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "contrast_ratio": 3.57,
+      "required_ratio": 3.0,
+      "level": "AA",
+      "text_size": "UI components",
+      "passes": true,
+      "wcag_aa_normal": false,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": false,
+      "wcag_aaa_large": false,
+      "label": "Input border"
+    },
+    {
+      "foreground": {
+        "input": "#0f5959",
+        "rgb": [
+          15,
+          89,
+          89
+        ],
+        "hex": "#0f5959"
+      },
+      "background": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "contrast_ratio": 8.1,
+      "required_ratio": 3.0,
+      "level": "AA",
+      "text_size": "UI components",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Focus"
+    },
+    {
+      "foreground": {
+        "input": "#ffffff",
+        "rgb": [
+          255,
+          255,
+          255
+        ],
+        "hex": "#ffffff"
+      },
+      "background": {
+        "input": "#0f5959",
+        "rgb": [
+          15,
+          89,
+          89
+        ],
+        "hex": "#0f5959"
+      },
+      "contrast_ratio": 8.1,
+      "required_ratio": 3.0,
+      "level": "AA",
+      "text_size": "UI components",
+      "passes": true,
+      "wcag_aa_normal": true,
+      "wcag_aa_large": true,
+      "wcag_aaa_normal": true,
+      "wcag_aaa_large": true,
+      "label": "Form focus"
+    }
+  ],
+  "failing_pairs": [],
+  "accessibility_grade": "A"
+}
